@@ -1,47 +1,329 @@
 {
-  "schema": 1,
-  "contentVersion": 2,
-  "curriculum": {
-    "path": "ot-2026.json",
-    "sha256": "08f9809e76fcbc1d1a9b3d6ca52d48579895d92014b5b7689ad437598cdd1824",
-    "bytes": 178692
-  },
-  "assets": [
+  "schema": 2,
+  "curricula": [
     {
-      "path": "assets/coloring/ot-2026-week-46.png",
-      "sha256": "6dd42b2a7f95216991b0e1fcaf4880a619fa20fb3a1b0aba76ed0f4eadd62933",
-      "bytes": 142612
+      "id": "ot-2026",
+      "contentVersion": 3,
+      "path": "ot-2026.json",
+      "sha256": "4489864cc699e769306607720957e70e985770618e25de5e68a8f49f140b6af2",
+      "bytes": 221192,
+      "assets": [
+        {
+          "path": "assets/coloring/ot-2026-week-43.png",
+          "sha256": "4d7a4d7af12b8d4784dede800c8f7df4a519526735691cc1eeb9cbe273da1e8f",
+          "bytes": 168079
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-44.png",
+          "sha256": "6045af29f93855f96dffd4ab93850accbfe0bbc26a9d19765207c99078c41587",
+          "bytes": 180830
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-46.png",
+          "sha256": "6dd42b2a7f95216991b0e1fcaf4880a619fa20fb3a1b0aba76ed0f4eadd62933",
+          "bytes": 142612
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-47.png",
+          "sha256": "9187ece175dfe49f9d2f180b7dc28b0378298f6de3eb0ebebf73f2c951e54a5e",
+          "bytes": 136899
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-48.png",
+          "sha256": "267c2c2170fd03108f72f94b79f97926b341b4cf0c147625654161f6dd672448",
+          "bytes": 138624
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-49.png",
+          "sha256": "cab916551ed14180b280152199175241b532e350c690249f0cf72fc39c8c0995",
+          "bytes": 144570
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-50.png",
+          "sha256": "baf92ecf78e00d08910c02064fb8eec076446f0640354778e83acf6330179aa5",
+          "bytes": 164646
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-51.png",
+          "sha256": "2763a5a925f9f311ae4742dc803cd8f7b3987d6775e64607bab26826484fc86e",
+          "bytes": 171779
+        },
+        {
+          "path": "assets/coloring/ot-2026-week-52.png",
+          "sha256": "459816792b06169d66baaca9337d004e406204cb798c430d9a2c59d6ed92beba",
+          "bytes": 82290
+        }
+      ]
     },
     {
-      "path": "assets/coloring/ot-2026-week-47.png",
-      "sha256": "9187ece175dfe49f9d2f180b7dc28b0378298f6de3eb0ebebf73f2c951e54a5e",
-      "bytes": 136899
-    },
-    {
-      "path": "assets/coloring/ot-2026-week-48.png",
-      "sha256": "267c2c2170fd03108f72f94b79f97926b341b4cf0c147625654161f6dd672448",
-      "bytes": 138624
-    },
-    {
-      "path": "assets/coloring/ot-2026-week-49.png",
-      "sha256": "cab916551ed14180b280152199175241b532e350c690249f0cf72fc39c8c0995",
-      "bytes": 144570
-    },
-    {
-      "path": "assets/coloring/ot-2026-week-50.png",
-      "sha256": "baf92ecf78e00d08910c02064fb8eec076446f0640354778e83acf6330179aa5",
-      "bytes": 164646
-    },
-    {
-      "path": "assets/coloring/ot-2026-week-51.png",
-      "sha256": "2763a5a925f9f311ae4742dc803cd8f7b3987d6775e64607bab26826484fc86e",
-      "bytes": 171779
-    },
-    {
-      "path": "assets/coloring/ot-2026-week-52.png",
-      "sha256": "459816792b06169d66baaca9337d004e406204cb798c430d9a2c59d6ed92beba",
-      "bytes": 82290
+      "id": "nt-2027",
+      "contentVersion": 1,
+      "path": "nt-2027.json",
+      "sha256": "581f562e1d15d587aeee97d51d8c7b91295cbba050c0aeaa379598b581882d6b",
+      "bytes": 1279208,
+      "assets": [
+        {
+          "path": "assets/coloring/nt-2027-week-01.png",
+          "sha256": "7554436df40905e1afe7ba05d3251a09e8321d9887de3be1b4fd7fa884906b10",
+          "bytes": 140751
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-02.png",
+          "sha256": "0edd1972d544e29fab7d8244a30ecbae399a9d59ec2df68ba9742225ca9e1d33",
+          "bytes": 141957
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-03.png",
+          "sha256": "ffdd9b14e44a4cb0b8defd9922ec0dd5bdab6f918aefd767501bd75670798bac",
+          "bytes": 148338
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-04.png",
+          "sha256": "2bcf0ca0f3e09cf1938663865ed2573f17a7edb878ccad71621be6c575367afe",
+          "bytes": 133789
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-05.png",
+          "sha256": "678b11918fc8045a44f3995339996efa831bc771bf6c2bfe2c1d29e51de36f23",
+          "bytes": 170936
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-06.png",
+          "sha256": "2ec99534f241cfdf5ae3ea3e7fd85c4e893e4f5c5bde15884cc40d464c9ed861",
+          "bytes": 172826
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-07.png",
+          "sha256": "8e5a03dd984b132195a785670f713bd2ecacf61d436bb606888329f57a580c3c",
+          "bytes": 122699
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-08.png",
+          "sha256": "7e5eedb6a9ee960c6f038e9cafd19d8a02efa43d4b1453365f50428eeac29cd2",
+          "bytes": 123847
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-09.png",
+          "sha256": "2722cb221617b3290d50e142f9e662080d14a6429f370ab75003e0f6e3dc2864",
+          "bytes": 154755
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-10.png",
+          "sha256": "387bb4f2adcfdd053e48226719db841232cc27f3c22fdb8d4d18968fbb9a8148",
+          "bytes": 174803
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-11.png",
+          "sha256": "5336bdd4d7a647480e7d8e12232bb6e7ad3b8221096576ada66187898887268d",
+          "bytes": 169863
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-12.png",
+          "sha256": "080fb93fc2568b8c7d325ffb200025f16c2951c682e54e513ac6c363b06532ed",
+          "bytes": 163615
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-13.png",
+          "sha256": "3749ec826787f4a287620b471d55e6a48ac18926cef5eea8e3f38097e65be112",
+          "bytes": 152495
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-14.png",
+          "sha256": "b0ee4a237360f18e9a94b3d5b8a5bf066460e2a98e3796b268a88cd9da658b38",
+          "bytes": 163887
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-15.png",
+          "sha256": "230e661a3bf7ad81727326b83a5db1054acb523faa641b654d8b5804a96b8f5c",
+          "bytes": 139885
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-16.png",
+          "sha256": "8c4c09c96d7219425dd33dbd3fc38f059b712864dab062b2b55474e0b5d64794",
+          "bytes": 168210
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-17.png",
+          "sha256": "3196a286981193407060ddba2eb76898ed07881a0698498ad4cd41f0e5ab3210",
+          "bytes": 169685
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-18.png",
+          "sha256": "630002f32f73032532e89fffe440861c14f5ad29165e2341482f462525b70ab9",
+          "bytes": 159829
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-19.png",
+          "sha256": "ac60bb861e0da92a9cb2488bb19cb8ba9a95cf278e58cd7374bf5aeb04a5361d",
+          "bytes": 176346
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-20.png",
+          "sha256": "cefb7d94ffb7997df1eef89f32c09ce0ce8f47dc3e0400c0113d512ffb54c857",
+          "bytes": 180288
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-21.png",
+          "sha256": "fe4a941a1a2c50629cab45aa0de229184b34bb7059cda7e51ccece7829de654c",
+          "bytes": 140438
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-22.png",
+          "sha256": "58aa236d514e2c99dee557f6fb60f8857abb006395faeb3d266a465a5e2b99f9",
+          "bytes": 139007
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-23.png",
+          "sha256": "465ebf5cdfa3399355121aa979acd02bed327654186d7b4df41f7b1e8f0b0f65",
+          "bytes": 110537
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-24.png",
+          "sha256": "add0043117ec9a4085947f2b804c3633c612b92dd4d0ab82991379b7332ea172",
+          "bytes": 137962
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-25.png",
+          "sha256": "758a6cc1875fe8bba61ac030662b8506e338157c692ea598e3c4f2cac4eccff9",
+          "bytes": 146175
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-26.png",
+          "sha256": "ef8d54860797489d528fdbf890aedefe57e5a60a68f097b58b18cefe1079800b",
+          "bytes": 171211
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-27.png",
+          "sha256": "e04be42a7c2db9902faf48af4d1d96d28868c3674c31f37f40519ca7ea7ba1b1",
+          "bytes": 163059
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-28.png",
+          "sha256": "7d6a52ccf6882e1240f4142e8144dd38610698a9230273a029a34765049d358b",
+          "bytes": 143603
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-29.png",
+          "sha256": "0ef5531561062cba6ad775c8f7f82c5c2d0ee91df11c461bf8db70a69ad46990",
+          "bytes": 164063
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-30.png",
+          "sha256": "bd00e3caa6187df3efc21b5db576d2cf9a451b2c063b8f484cb0d4b3accb566e",
+          "bytes": 154030
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-31.png",
+          "sha256": "3ae33c507b8d126b4e857d9e6dfcae11b7720f17b016b9c868500dc647bd9b01",
+          "bytes": 179441
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-32.png",
+          "sha256": "53da5ec2a648460c654e7a6d9322ec0bf31f1614b69c1bb8f3a3b9348aa6d014",
+          "bytes": 107141
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-33.png",
+          "sha256": "873202d1c9a945e7a65168cdbcbd095f2797627f2f68ebc050f04caa91009b42",
+          "bytes": 148865
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-34.png",
+          "sha256": "74fd204e6c15cd1de52a260468bea976af89926caebb3935eebad0c83cda6800",
+          "bytes": 147883
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-35.png",
+          "sha256": "6a96884096955fcdc110dc420716dcf0538d404d1bdaedb3b36bfb8c48a286af",
+          "bytes": 180763
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-36.png",
+          "sha256": "a4c38b149a27d8e90218719b81d9866311de3b55f8fd040217fcb72e645b64aa",
+          "bytes": 194349
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-37.png",
+          "sha256": "e403d6bbfbeafcb1963ddede8ac5f797496c4af754bb855045d63a7ab192b207",
+          "bytes": 153908
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-38.png",
+          "sha256": "a3ac1771ae2d2cf20885d1fc9fa25d25b5aff5e82834eba5e4c5421149daf96f",
+          "bytes": 134075
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-39.png",
+          "sha256": "fd1984e4cd3d15775173e98c3b149a97917c4d48220ca2f93f5acf2d059ae111",
+          "bytes": 182243
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-40.png",
+          "sha256": "3a9b57bc5e6ceecc056e16438cc8d1d594b3e1ecf985dc530507c20ade05a58a",
+          "bytes": 138575
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-41.png",
+          "sha256": "3a9914cc44178de43098b5066bd5622a3afb4f76eb5d8df85a5d53564ba2d8d4",
+          "bytes": 147355
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-42.png",
+          "sha256": "5ae563ca388642773728eda38f3673bb3a41220a37581a7a7e5ddfa299740140",
+          "bytes": 157411
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-43.png",
+          "sha256": "a4255f9c1fd8c84665a057a9b558c5bee7f772d63a06c2e583515eb553c8f6c6",
+          "bytes": 135523
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-44.png",
+          "sha256": "447a4b6e16a7cc08dbf4092421aa93a96d239b3547bb060f5770d4758e6cb9da",
+          "bytes": 177339
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-45.png",
+          "sha256": "cc4948d6924dbbbd5f9886bff6c8f4917914ca07ec04ba0739fdf5965bff2bbc",
+          "bytes": 173802
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-46.png",
+          "sha256": "0a989480401782a26a5fb86dd90e50b346e8070442957e9fa2150b4b0b4d3554",
+          "bytes": 186319
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-47.png",
+          "sha256": "84d0035cbc2b216ccef2cb26a8db4cc43e00e1c5832f25c9b8a22b00617cb5bf",
+          "bytes": 157244
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-48.png",
+          "sha256": "c1c19ddccf609ffbbc1c1f41095f65cd775aa917a32cc0aec6df051d499cb9e5",
+          "bytes": 175543
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-49.png",
+          "sha256": "8b361b856902d8a82a4f2325a89274029e2cd1f4d7006cd8c4428c0f4b6c16cf",
+          "bytes": 185899
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-50.png",
+          "sha256": "69f57039e3afa43197d1bf012d18a0664f23faebdb3ac2628e314a6013232768",
+          "bytes": 181677
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-51.png",
+          "sha256": "9bf11a1caa0c7646fc9429bfb3f844d33f10ef5477206c753039499111c1ba73",
+          "bytes": 193730
+        },
+        {
+          "path": "assets/coloring/nt-2027-week-52.png",
+          "sha256": "2c09f4ea6f1bc6ac5c38bef1fa8e2d532d81d64734c587efd8ac99fe32fa5f43",
+          "bytes": 185169
+        }
+      ]
     }
   ],
-  "publishedAt": "2026-11-11T22:34:05.346Z"
+  "publishedAt": "2026-12-16T21:41:10.409Z"
 }
